@@ -1,0 +1,92 @@
+:root {
+  /* LEO Agro FieldForce Colour Palette */
+  --color-forest-green: #183D2B;
+  --color-machinery-green: #285C3B;
+  --color-harvest-gold: #E8B33E;
+  --color-field-olive: #718355;
+  --color-warm-ivory: #F8F5EC;
+  --color-pure-white: #FFFFFF;
+  --color-earth-brown: #785A3C;
+  --color-industrial-charcoal: #202820;
+  --color-muted-stone: #626B60;
+  --color-deep-forest: #10271D;
+  --color-soft-sage: #E7EDE3;
+  --color-machinery-border: #D7DED3;
+  --color-dark-gold: #805900;
+
+  /* Mandatory Legendary One Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(
+    90deg,
+    #0066E6 0%,
+    #22C8F4 28%,
+    #65D6B1 55%,
+    #91D66A 78%,
+    #C9EE48 100%
+  );
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', sans-serif;
+  --font-body: 'Public Sans', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(3rem, 5.5vw + 1rem, 6.25rem);
+  --text-section: clamp(2.125rem, 2.8vw + 1rem, 3.85rem);
+  --text-product: clamp(1.5rem, 1.4vw + 0.9rem, 2.25rem);
+  --text-supporting: clamp(1.1875rem, 0.9vw + 0.85rem, 1.625rem);
+  --text-body: clamp(0.9375rem, 0.35vw + 0.85rem, 1.0625rem);
+  --text-spec: clamp(0.8125rem, 0.25vw + 0.75rem, 0.9375rem);
+  --text-stat: clamp(2.375rem, 3.2vw + 1rem, 4.375rem);
+}
+
+html {
+  font-family: var(--font-body);
+  background-color: var(--color-warm-ivory);
+  color: var(--color-industrial-charcoal);
+  scroll-padding-top: 84px;
+}
+
+body {
+  overflow-x: clip;
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+/* Topographic Agricultural Field Contour Pattern */
+.bg-field-contours {
+  background-image: url("data:image/svg+xml,%3Csvg width='420' height='420' viewBox='0 0 420 420' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23718355' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M-40 60 C 80 20, 180 120, 310 70 C 380 42, 430 85, 460 65'/%3E%3Cpath d='M-40 110 C 90 70, 195 165, 325 115 C 395 88, 435 130, 460 115'/%3E%3Cpath d='M-40 165 C 100 130, 210 215, 340 165 C 400 142, 435 180, 460 168'/%3E%3Cpath d='M-40 225 C 110 190, 225 270, 350 220 C 405 198, 440 232, 460 220'/%3E%3Cpath d='M-40 285 C 105 250, 215 330, 345 280 C 400 258, 435 292, 460 280'/%3E%3Cpath d='M-40 345 C 95 315, 200 390, 335 340 C 395 318, 435 355, 460 340'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-field-contours-dark {
+  background-image: url("data:image/svg+xml,%3Csvg width='420' height='420' viewBox='0 0 420 420' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23E8B33E' stroke-opacity='0.08' stroke-width='1'%3E%3Cpath d='M-40 60 C 80 20, 180 120, 310 70 C 380 42, 430 85, 460 65'/%3E%3Cpath d='M-40 125 C 90 85, 195 180, 325 130 C 395 103, 435 145, 460 130'/%3E%3Cpath d='M-40 195 C 100 160, 210 245, 340 195 C 400 172, 435 210, 460 198'/%3E%3Cpath d='M-40 265 C 110 230, 225 310, 350 260 C 405 238, 440 272, 460 260'/%3E%3Cpath d='M-40 335 C 105 300, 215 380, 345 330 C 400 308, 435 342, 460 330'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Industrial Engineering Grid for Flagship Showcase */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(232, 179, 62, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(232, 179, 62, 0.07) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Skip to main content link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  background: var(--color-harvest-gold);
+  color: var(--color-deep-forest);
+  padding: 0.75rem 1.25rem;
+  font-weight: 700;
+  border-radius: 0 0 6px 0;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-harvest-gold);
+  outline-offset: 2px;
+}

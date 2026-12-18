@@ -1,0 +1,117 @@
+/* Industrial Component Typography & Surfaces */
+
+.font-display-heading {
+  font-family: var(--font-display);
+  letter-spacing: -0.01em;
+  line-height: 0.96;
+}
+
+.text-hero-title {
+  font-size: var(--text-hero);
+}
+
+.text-section-title {
+  font-size: var(--text-section);
+}
+
+.text-product-title {
+  font-size: var(--text-product);
+}
+
+.text-supporting-title {
+  font-size: var(--text-supporting);
+}
+
+.text-stat-figure {
+  font-size: var(--text-stat);
+  font-family: var(--font-display);
+  line-height: 1;
+}
+
+.spec-text {
+  font-size: var(--text-spec);
+}
+
+.section-container {
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+  .section-container {
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+.section-container-wide {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-padding {
+  padding-top: 3.75rem;
+  padding-bottom: 3.75rem;
+}
+
+@media (min-width: 768px) {
+  .section-padding {
+    padding-top: 5.5rem;
+    padding-bottom: 5.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-padding {
+    padding-top: 6.5rem;
+    padding-bottom: 6.5rem;
+  }
+}
+
+/* Mandatory Legendary One Attribution Styling */
+.legendary-one-link {
+  color: #65D6B1;
+  background-image: var(--legendary-one-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  transition: opacity 0.2s ease, filter 0.2s ease;
+}
+
+.legendary-one-link:hover,
+.legendary-one-link:focus-visible {
+  filter: brightness(1.12);
+  text-decoration: underline;
+  text-decoration-color: #65D6B1;
+  text-underline-offset: 4px;
+}
+
+@supports not (-webkit-background-clip: text) {
+  .legendary-one-link {
+    color: #65D6B1;
+    background-image: none;
+    -webkit-text-fill-color: initial;
+  }
+}
+
+/* Subtle horizontal scrollbar for category rail on mobile */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
